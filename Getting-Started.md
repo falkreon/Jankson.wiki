@@ -3,11 +3,11 @@
 Via gradle:
 ```java
 repositories {
-    maven { url "https://oss.sonatype.org/content/repositories/snapshots/" }
+    mavenCentral()
 }
 
 dependencies {
-    compile "blue.endless:jankson:1.1.0-SNAPSHOT"
+    compile "blue.endless:jankson:1.1.0"
 }
 ```
 # Getting started
