@@ -3,7 +3,7 @@
 `build.gradle.kts`
 ```kotlin
 repositories {
-    maven(url = "https://oss.sonatype.org/content/repositories/snapshots/")
+    mavenCentral()
 }
 
 dependencies {
@@ -17,7 +17,7 @@ dependencies {
 object Versions {
   const val kotlin = "1.3.11"
   
-  const val jankson = "1.1.0-SNAPSHOT"
+  const val jankson = "1.1.0"
   
   // other versions here
 }
